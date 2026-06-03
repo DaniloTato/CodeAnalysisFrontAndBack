@@ -1,4 +1,4 @@
-# Parte 2. Análisis del Frontend
+# Análisis del Frontend
 
 ```text
 ┌───────────────────────┐
